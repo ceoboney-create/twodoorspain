@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHOOSE YOUR PATH | FGG x REPFAM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;900&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --gold: #FFD700; 
+            --blue: #38bdf8;
+            --bg: #050505; 
+            --glass: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        * { box-sizing: border-box; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        body { 
+            background: var(--bg); 
+            color: #fff; 
+            font-family: 'Inter', sans-serif; 
+            margin: 0; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .split-container {
+            display: flex;
+            width: 100%;
+            max-width: 1200px;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .door {
+            flex: 1;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        /* Door 1: FGG (Traffic) */
+        .door-fgg:hover {
+            border-color: var(--blue);
+            box-shadow: 0 0 50px rgba(56, 189, 248, 0.1);
+            transform: translateY(-10px);
+        }
+
+        /* Door 2: REPFAM (Infrastructure) */
+        .door-repfam:hover {
+            border-color: var(--gold);
+            box-shadow: 0 0 50px rgba(255, 215, 0, 0.1);
+            transform: translateY(-10px);
+        }
+
+        .eyebrow {
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 900;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3rem;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            font-weight: 900;
+            text-transform: uppercase;
+            border-radius: 4px;
+            letter-spacing: 1px;
+        }
+
+        .fgg-text { color: var(--blue); }
+        .repfam-text { color: var(--gold); }
+        
+        .fgg-btn { background: var(--blue); color: #000; }
+        .repfam-btn { background: var(--gold); color: #000; }
+
+        @media (max-width: 800px) {
+            .split-container { flex-direction: column; }
+            h2 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="split-container">
+        
+        <!-- PATH A: THE FGG TRAFFIC LAB -->
+        <a href="/blitz" class="door door-fgg">
+            <span class="eyebrow fgg-text">The Traffic Engine</span>
+            <h2>FGG<br>TRAFFIC LAB</h2>
+            <p>I have a product, but nobody is seeing it. I need the 14-Day Blitz to dominate search and social.</p>
+            <div class="btn fgg-btn">Enter Lab →</div>
+        </a>
+
+        <!-- PATH B: THE REPFAM SOVEREIGN FACTORY -->
+        <a href="/blueprint" class="door door-repfam">
+            <span class="eyebrow repfam-text">The Ownership Engine</span>
+            <h2>REPFAM<br>SOVEREIGNTY</h2>
+            <p>I’m tired of paying "Guru Rent." I need to deploy my permanent Digital Headquarters and own my assets.</p>
+            <div class="btn repfam-btn">Enter Factory →</div>
+        </a>
+
+    </div>
+
+</body>
+</html>
